@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clickable — turn links you can see into links you can click</title>
+  <meta name="description" content="Clickable is a Chrome extension that scans images, video, and screens for QR codes and text URLs — 100% locally, nothing ever leaves your browser." />
+  <link rel="icon" href="assets/icons/icon48.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <h1>Clickable</h1>
+      </div>
+      <p class="tagline">Turn links you can <em>see</em> into links you can <em>click</em>.</p>
+      <div class="cta-row">
+        <!-- Swap this for the real Chrome Web Store listing link once published -->
+        <a class="btn primary" href="#">Get it on Chrome Web Store</a>
+        <a class="btn" href="https://github.com/machvelli/clickable">View source on GitHub</a>
+        <a class="btn" href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <p>
+        A URL burned into a YouTube video. A QR code on someone's screen
+        during a call. A link in a Discord screenshot. Clickable finds them
+        and makes them clickable — right from the pixels, with nothing sent
+        anywhere.
+      </p>
+    </section>
+
+    <section>
+      <div class="privacy-badge">
+        🔒 100% local. Every scan is processed on your device — no pixel,
+        image, or URL is ever transmitted anywhere.
+      </div>
+    </section>
+
+    <section>
+      <h2>What it does</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Scan anything on screen</h3>
+          <p>Images, video frames, drag-selected regions, even other apps via screen share — one hotkey each.</p>
+        </div>
+        <div class="feature-card">
+          <h3>QR + text URLs</h3>
+          <p>Fast, reliable QR decoding plus local OCR (including a neural engine) for burned-in text links.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Nothing leaves your browser</h3>
+          <p>No backend, no accounts, no analytics. Verifiable in DevTools — zero network requests during a scan.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Built to be checked</h3>
+          <p>Every scan shows you exactly what it read, at full resolution — reopen any past scan from your history.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>See it in action</h2>
+
+      <figure class="hero-shot">
+        <img src="assets/screenshots/qr-in-video-hero.jpg" alt="Clickable detecting a QR code inside a playing YouTube video, with the in-page notification and results window both showing the found link" loading="lazy" />
+        <figcaption>Press a hotkey while a video is playing — Clickable reads the frame, shows a quick on-page notification, and opens the full result. No pausing, no phone required.</figcaption>
+      </figure>
+
+      <div class="showcase">
+        <div class="showcase-item">
+          <img src="assets/screenshots/region-select-qr.jpg" alt="Dragging a selection box around a QR code overlaid on a video" loading="lazy" />
+          <div class="showcase-text">
+            <h3>Drag a box around anything</h3>
+            <p>Don't want to scan the whole frame? Select just the part with the code or the link — a screenshot someone sent you, a slide in a stream, a sign in a photo.</p>
+          </div>
+        </div>
+
+        <div class="showcase-item reverse">
+          <img src="assets/screenshots/results-ocr-domains.jpg" alt="Clickable's results panel listing three domains — youtube.com, wake-up-network.com, and yandex.ru — read via OCR from a data table" loading="lazy" />
+          <div class="showcase-text">
+            <h3>Reads text, not just QR codes</h3>
+            <p>Local OCR finds real URLs in whatever's on screen — a table, a caption, a burned-in link in a video — and leaves plain words alone. Every scan also shows the exact area it read, at full resolution.</p>
+          </div>
+        </div>
+
+        <div class="showcase-item">
+          <img src="assets/screenshots/results-empty-state.png" alt="Clickable's starting screen with buttons to scan a video frame, a region, or another app" loading="lazy" />
+          <div class="showcase-text">
+            <h3>Three ways to scan</h3>
+            <p>A hotkey for the current video frame, a drag-select for a specific region, or hand it a whole other window or app — screen shares, Discord calls, anything on your desktop.</p>
+          </div>
+        </div>
+
+        <div class="showcase-item reverse">
+          <img src="assets/screenshots/history-tab.png" alt="Clickable's history tab showing a saved scan with a thumbnail and the link it found" loading="lazy" />
+          <div class="showcase-text">
+            <h3>History that's actually useful</h3>
+            <p>Every scan is saved locally, full resolution, so you can reopen it later — not just the link, the exact image that was read. Delete what you don't want, keep what you do.</p>
+          </div>
+        </div>
+
+        <div class="showcase-item">
+          <img src="assets/screenshots/settings-tab.png" alt="Clickable's settings tab showing keyboard shortcuts, scanning toggles, and history retention" loading="lazy" />
+          <div class="showcase-text">
+            <h3>Configurable, not fiddly</h3>
+            <p>Set your own shortcuts, turn OCR on or off, decide whether results open automatically, and control exactly how much history sticks around.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <p class="muted">
+        Clickable is free. If it's been useful,
+        <a href="https://buymeacoffee.com/machvelli">you can buy me a coffee</a>
+        — totally optional, nothing in the extension is ever locked either way.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div>Clickable — a Chrome extension by machvelli</div>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/machvelli/clickable">GitHub</a>
+      <a href="mailto:machvelli.dev@gmail.com">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
